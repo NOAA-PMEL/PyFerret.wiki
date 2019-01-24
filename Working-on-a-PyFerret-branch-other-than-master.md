@@ -34,7 +34,8 @@ as an "upstream" repository, which allows merging in changes made in Ferret code
 ```code
 git remote add upstream git@github.com:NOAA-PMEL/Ferret.git
 ```
-This command only adds the name ```upstream``` as a known remote site;nothing is uploaded at this time.
+This command only adds the name ```upstream``` as a known remote site;
+nothing is uploaded at this time.
 ```code
 <~/git/pyferret_dsg> % git config --list
    ...
